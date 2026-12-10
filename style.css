@@ -8,3 +8,6 @@ html{color-scheme:dark} .gold,.gold:link,.gold:visited,.gold:hover,.gold:active,
 
 /* V4.1: atendimento compacto em telas móveis */
 @media(max-width:640px){.float-contact{width:48px;height:48px;min-width:48px;min-height:48px;padding:0;border-radius:50%;justify-content:center;gap:0;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom))}.float-contact span{display:none}.float-contact svg{width:24px;height:24px;flex-shrink:0}}
+
+/* V4.2: contato comercial da agência */
+.vektor-cta{background:#0a1426;border-top:1px solid #00bfff55;padding:48px 0;color:#fff}.vektor-cta .eyebrow{color:#00bfff}.vektor-cta p{max-width:720px}.vektor-cta .gold{background:#00bfff!important}.vektor-cta .gold:hover{background:#78e2ff!important}.vektor-cta .fine{color:#c4cec6}.float-contact{background:#00bfff}.float-contact:hover{background:#78e2ff}
